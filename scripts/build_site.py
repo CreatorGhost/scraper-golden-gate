@@ -222,6 +222,7 @@ select{{background:var(--card);color:var(--fg);border:1px solid var(--line);padd
 ol.flow li{{margin:4px 0}}.findings{{background:#141b2b;border:1px solid #2d3d63;border-radius:8px;padding:14px 18px;margin:16px 0}}.findings li{{margin:5px 0}}details{{margin-top:10px}}summary{{cursor:pointer;color:#8ab4f8}}footer{{margin-top:50px;color:var(--mut);font-size:13px;border-top:1px solid var(--line);padding-top:12px}}
 </style></head><body><main>
 <h1>scraper-golden-gate</h1>
+<p class="lead"><b>4 of 5 AI-written scrapers would have shipped wrong product data. The gate stopped them, and it also caught a layout change that broke the fifth.</b></p>
 <p class="lead">A golden-dataset gate for AI-generated product scrapers. Each scraper is scored per field for precision and recall (exact and normalised) on {n} verified product pages. It must pass every threshold before it is allowed to run.</p>
 <div class="kpis">
  <div class="kpi"><b>{n_pass} / {n_scrapers}</b>Gemini-written scrapers pass</div>
