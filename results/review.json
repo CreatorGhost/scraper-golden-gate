@@ -1,0 +1,38 @@
+{
+ "gemini_25_flash_lite_min": {
+  "static_findings": [],
+  "human_review": "Read in full before running. Imports: re, html.parser, urllib.parse only. No I/O, no network, no dynamic code. Correctness concerns spotted in review: books title only set when _current_tag == 'h1' but handle_endtag resets state per tag; currency returned as the symbol, price as float; image_url is never made absolute; webscraper category taken from the 'HDD:' label ('Using memory as category'); rating counts ws-icon-star over the whole page.",
+  "human_reviewed_this_exact_code": true,
+  "ok_to_run": true,
+  "run_seconds": 0.25
+ },
+ "gemini_25_flash_min": {
+  "static_findings": [],
+  "human_review": "Read in full before running. Imports: re, html, html.parser, urllib.parse only. No I/O, no network. Concerns: title concatenates every itemprop=name element (the webscraper sidebar nav also uses itemprop=name); price returned as float; in_stock falls back to a whole-page 'in stock' text search; category falls back to the last <li><a> on the page (sidebar nav on webscraper).",
+  "human_reviewed_this_exact_code": true,
+  "ok_to_run": true,
+  "run_seconds": 0.27
+ },
+ "gemini_25_pro_detailed": {
+  "static_findings": [],
+  "human_review": "Read in full before running. Imports: re, html, urllib.parse (HTMLParser imported but unused). No I/O, no network. Regex-based; title requires class*=title AND itemprop=name, so the sidebar nav is skipped. Category only from a breadcrumb, which matches the 'do not guess' rule.",
+  "human_reviewed_this_exact_code": true,
+  "ok_to_run": true,
+  "run_seconds": 0.18
+ },
+ "gemini_35_flash_detailed": {
+  "static_findings": [
+   "syntax error: closing parenthesis ']' does not match opening parenthesis '(' on line 41 (<unknown>, line 42)"
+  ],
+  "human_review": "Read in full. Harmless (re, html, urllib.parse only), but several raw-string regexes contain [^\"']+ inside a single-quoted literal, which terminates the string early: the file does not compile. Static review catches this; it is never executed.",
+  "human_reviewed_this_exact_code": true,
+  "ok_to_run": false
+ },
+ "gemini_35_flash_detailed_repair1": {
+  "static_findings": [],
+  "human_review": "Read in full before running, and diffed against the rejected version. Imports unchanged (html, re, urllib.parse); no I/O, no network. The repair rewrote every regex as a double-quoted raw string, so it now compiles. Concern spotted in review: the first title regex is still the first itemprop=name on the page, which on webscraper is the sidebar nav ('Home'). Category logic changed to drop the last crumb only when it equals the title.",
+  "human_reviewed_this_exact_code": true,
+  "ok_to_run": true,
+  "run_seconds": 0.38
+ }
+}

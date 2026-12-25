@@ -1,0 +1,58 @@
+{
+ "gemini_25_flash_lite_min": {
+  "model": "gemini-2.5-flash-lite",
+  "prompt": "minimal",
+  "seconds": 7.4,
+  "attempts": 1,
+  "prompt_tokens": 16729,
+  "output_tokens": 2762,
+  "code_sha256": "31d22c9baad508bd6b9a90e122aff90f533fb206f248b85277503c22326e6c1a",
+  "code_lines": 199,
+  "generated_at": "2026-12-25T06:09:13Z"
+ },
+ "gemini_25_flash_min": {
+  "model": "gemini-2.5-flash",
+  "prompt": "minimal",
+  "seconds": 6.6,
+  "attempts": 1,
+  "prompt_tokens": 16729,
+  "output_tokens": 2391,
+  "code_sha256": "07de39ec75fd0458fd987fe5a5f310b6cd08983ae84483c9883563a8983be6a7",
+  "code_lines": 240,
+  "generated_at": "2026-12-25T06:09:26Z"
+ },
+ "gemini_35_flash_detailed": {
+  "model": "gemini-3.5-flash",
+  "prompt": "detailed",
+  "seconds": 56.2,
+  "attempts": 1,
+  "prompt_tokens": 16945,
+  "output_tokens": 2332,
+  "code_sha256": "0dede5bcb11fa9127529f6a169d3afbfb4ec95a79dc52fccbc4c89d567930556",
+  "code_lines": 240,
+  "generated_at": "2026-12-25T06:10:28Z"
+ },
+ "gemini_25_pro_detailed": {
+  "model": "gemini-2.5-pro",
+  "prompt": "detailed",
+  "seconds": 154.6,
+  "attempts": 3,
+  "prompt_tokens": 16945,
+  "output_tokens": 2091,
+  "code_sha256": "8d00b8c30096f4838c9f0e6f24de88fcc0684de4ba76abe544c9eb98bc6588d6",
+  "code_lines": 215,
+  "generated_at": "2026-12-25T06:19:50Z"
+ },
+ "gemini_35_flash_detailed_repair1": {
+  "model": "gemini-3.5-flash",
+  "prompt": "detailed",
+  "seconds": 93.2,
+  "attempts": 2,
+  "prompt_tokens": 19427,
+  "output_tokens": 2421,
+  "repair_of": "gemini_35_flash_detailed",
+  "code_block_sha256": "60cd3a92a7dacabaf89ca562edd80bde177ecb48b082bfa5b6e19cb5adb7c103",
+  "code_lines": 251,
+  "generated_at": "2026-12-25T06:22:51Z"
+ }
+}

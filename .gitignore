@@ -1,0 +1,10 @@
+# raw HTML caches are never committed; recreate with scripts/fetch_pages.py
+cache/
+*.html
+!docs/index.html
+__pycache__/
+*.pyc
+# secrets
+*KEY*
+*.key
+.env

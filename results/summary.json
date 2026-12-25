@@ -1,0 +1,491 @@
+{
+ "thresholds": {
+  "min_precision": 0.98,
+  "min_recall": 0.95,
+  "max_error_rate": 0.0
+ },
+ "golden_pages": 60,
+ "scrapers": [
+  {
+   "scraper": "gemini_25_flash_lite_min",
+   "verdict": "BLOCK",
+   "reasons": [
+    "error_rate 50.00% > 0%",
+    "title: recall 0.500 < 0.95",
+    "price: precision 0.033 < 0.98",
+    "price: recall 0.017 < 0.95",
+    "currency: precision 0.000 < 0.98",
+    "currency: recall 0.000 < 0.95",
+    "in_stock: precision 0.000 < 0.98",
+    "in_stock: recall 0.000 < 0.95",
+    "rating: recall 0.000 < 0.95",
+    "category: precision 0.000 < 0.98",
+    "category: recall 0.000 < 0.95",
+    "image_url: recall 0.000 < 0.95",
+    "product_url: recall 0.500 < 0.95"
+   ],
+   "error_rate": 0.5,
+   "failing_cells": 359,
+   "fields": {
+    "title": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 0.5
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 0.5
+     }
+    },
+    "price": {
+     "exact": {
+      "precision": 0.0333,
+      "recall": 0.0167
+     },
+     "normalised": {
+      "precision": 0.0333,
+      "recall": 0.0167
+     }
+    },
+    "currency": {
+     "exact": {
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "normalised": {
+      "precision": 0.0,
+      "recall": 0.0
+     }
+    },
+    "in_stock": {
+     "exact": {
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "normalised": {
+      "precision": 0.0,
+      "recall": 0.0
+     }
+    },
+    "rating": {
+     "exact": {
+      "precision": null,
+      "recall": 0.0
+     },
+     "normalised": {
+      "precision": null,
+      "recall": 0.0
+     }
+    },
+    "category": {
+     "exact": {
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "normalised": {
+      "precision": 0.0,
+      "recall": 0.0
+     }
+    },
+    "image_url": {
+     "exact": {
+      "precision": null,
+      "recall": 0.0
+     },
+     "normalised": {
+      "precision": null,
+      "recall": 0.0
+     }
+    },
+    "product_url": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 0.5
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 0.5
+     }
+    }
+   }
+  },
+  {
+   "scraper": "gemini_25_flash_min",
+   "verdict": "BLOCK",
+   "reasons": [
+    "title: precision 0.500 < 0.98",
+    "title: recall 0.500 < 0.95",
+    "category: precision 0.000 < 0.98",
+    "category: recall 0.000 < 0.95",
+    "image_url: precision 0.508 < 0.98",
+    "image_url: recall 0.500 < 0.95"
+   ],
+   "error_rate": 0.0,
+   "failing_cells": 120,
+   "fields": {
+    "title": {
+     "exact": {
+      "precision": 0.5,
+      "recall": 0.5
+     },
+     "normalised": {
+      "precision": 0.5,
+      "recall": 0.5
+     }
+    },
+    "price": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "currency": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "in_stock": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "rating": {
+     "exact": {
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "category": {
+     "exact": {
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "normalised": {
+      "precision": 0.0,
+      "recall": 0.0
+     }
+    },
+    "image_url": {
+     "exact": {
+      "precision": 0.5085,
+      "recall": 0.5
+     },
+     "normalised": {
+      "precision": 0.5085,
+      "recall": 0.5
+     }
+    },
+    "product_url": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    }
+   }
+  },
+  {
+   "scraper": "gemini_25_pro_detailed",
+   "verdict": "PASS",
+   "reasons": [],
+   "error_rate": 0.0,
+   "failing_cells": 0,
+   "fields": {
+    "title": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "price": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "currency": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "in_stock": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "rating": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "category": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "image_url": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "product_url": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    }
+   }
+  },
+  {
+   "scraper": "gemini_35_flash_detailed",
+   "verdict": "BLOCK",
+   "reasons": [
+    "static code review failed",
+    "error_rate 100.00% > 0%",
+    "title: recall 0.000 < 0.95",
+    "price: recall 0.000 < 0.95",
+    "currency: recall 0.000 < 0.95",
+    "in_stock: recall 0.000 < 0.95",
+    "rating: recall 0.000 < 0.95",
+    "category: recall 0.000 < 0.95",
+    "image_url: recall 0.000 < 0.95",
+    "product_url: recall 0.000 < 0.95"
+   ],
+   "error_rate": 1.0,
+   "failing_cells": 420,
+   "fields": {
+    "title": {
+     "exact": {
+      "precision": null,
+      "recall": 0.0
+     },
+     "normalised": {
+      "precision": null,
+      "recall": 0.0
+     }
+    },
+    "price": {
+     "exact": {
+      "precision": null,
+      "recall": 0.0
+     },
+     "normalised": {
+      "precision": null,
+      "recall": 0.0
+     }
+    },
+    "currency": {
+     "exact": {
+      "precision": null,
+      "recall": 0.0
+     },
+     "normalised": {
+      "precision": null,
+      "recall": 0.0
+     }
+    },
+    "in_stock": {
+     "exact": {
+      "precision": null,
+      "recall": 0.0
+     },
+     "normalised": {
+      "precision": null,
+      "recall": 0.0
+     }
+    },
+    "rating": {
+     "exact": {
+      "precision": null,
+      "recall": 0.0
+     },
+     "normalised": {
+      "precision": null,
+      "recall": 0.0
+     }
+    },
+    "category": {
+     "exact": {
+      "precision": null,
+      "recall": 0.0
+     },
+     "normalised": {
+      "precision": null,
+      "recall": 0.0
+     }
+    },
+    "image_url": {
+     "exact": {
+      "precision": null,
+      "recall": 0.0
+     },
+     "normalised": {
+      "precision": null,
+      "recall": 0.0
+     }
+    },
+    "product_url": {
+     "exact": {
+      "precision": null,
+      "recall": 0.0
+     },
+     "normalised": {
+      "precision": null,
+      "recall": 0.0
+     }
+    }
+   }
+  },
+  {
+   "scraper": "gemini_35_flash_detailed_repair1",
+   "verdict": "BLOCK",
+   "reasons": [
+    "title: precision 0.500 < 0.98",
+    "title: recall 0.500 < 0.95"
+   ],
+   "error_rate": 0.0,
+   "failing_cells": 30,
+   "fields": {
+    "title": {
+     "exact": {
+      "precision": 0.5,
+      "recall": 0.5
+     },
+     "normalised": {
+      "precision": 0.5,
+      "recall": 0.5
+     }
+    },
+    "price": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "currency": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "in_stock": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "rating": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "category": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "image_url": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    },
+    "product_url": {
+     "exact": {
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "normalised": {
+      "precision": 1.0,
+      "recall": 1.0
+     }
+    }
+   }
+  }
+ ],
+ "generated_at": "2026-12-25T06:31:44Z"
+}

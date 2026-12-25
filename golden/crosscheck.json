@@ -1,0 +1,3884 @@
+{
+ "summary": {
+  "products": 60,
+  "by_site": {
+   "books": 30,
+   "webscraper": 30
+  },
+  "field_checks": 480,
+  "field_checks_with_2plus_views": 420,
+  "disagreements": []
+ },
+ "checks": [
+  {
+   "id": "books:its-only-the-himalayas_981",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:see-america-a-celebration-of-our-national-parks-treasured-sites_732",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:under-the-tuscan-sun_504",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:a-summer-in-europe_458",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:the-great-railway-bazaar_446",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:a-year-in-provence-provence-1_421",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:neither-here-nor-there-travels-in-europe_198",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:1000-places-to-see-before-you-die_1",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:a-light-in-the-attic_1000",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:the-black-maria_991",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:shakespeares-sonnets_989",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:olio_984",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:you-cant-bury-them-all-poems_961",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:slow-states-of-collapse-poems_960",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:untitled-collection-sabbath-poems-2014_953",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:poems-that-make-grown-women-cry_824",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:night-sky-with-exit-wounds_822",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:salt_731",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:quarter-life-poetry-poems-for-the-young-broke-and-hangry_727",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:out-of-print-city-lights-spotlight-no-14_536",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:les-fleurs-du-mal_530",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:howl-and-other-poems_522",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:leave-this-song-behind-teen-poetry-at-its-best_474",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:the-crossover_398",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:booked_365",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "books:twenty-love-poems-and-a-song-of-despair_91",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-10",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-11",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-12",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-13",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-14",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-15",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-16",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-17",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-18",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-19",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-20",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-21",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-22",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-23",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-24",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-25",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-26",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-27",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-28",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-29",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-30",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-1",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-2",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-3",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-4",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-5",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-6",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-7",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-8",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  },
+  {
+   "id": "webscraper:product-9",
+   "fields": {
+    "title": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "price": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "currency": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "in_stock": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "rating": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "category": {
+     "views": [
+      "A_product_dom"
+     ],
+     "agree": true
+    },
+    "image_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page",
+      "C_product_regex"
+     ],
+     "agree": true
+    },
+    "product_url": {
+     "views": [
+      "A_product_dom",
+      "B_listing_page"
+     ],
+     "agree": true
+    }
+   }
+  }
+ ]
+}

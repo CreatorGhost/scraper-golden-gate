@@ -1,0 +1,539 @@
+{
+ "scraper": "gemini_35_flash_detailed_repair1",
+ "code_sha256": "b8e98ff18eefd45d4335a2e7523e116657cb1d2e9e91a47f53486f2378538c43",
+ "verdict": "BLOCK",
+ "reasons": [
+  "title: precision 0.500 < 0.98",
+  "title: recall 0.500 < 0.95"
+ ],
+ "review": {
+  "static_findings": [],
+  "human_review": "Read in full before running, and diffed against the rejected version. Imports unchanged (html, re, urllib.parse); no I/O, no network. The repair rewrote every regex as a double-quoted raw string, so it now compiles. Concern spotted in review: the first title regex is still the first itemprop=name on the page, which on webscraper is the sidebar nav ('Home'). Category logic changed to drop the last crumb only when it equals the title.",
+  "human_reviewed_this_exact_code": true,
+  "ok_to_run": true,
+  "run_seconds": 0.38
+ },
+ "pages": 60,
+ "error_rate": 0.0,
+ "errors": [],
+ "fields": {
+  "title": {
+   "exact": {
+    "tp": 30,
+    "fp": 30,
+    "fn": 30,
+    "precision": 0.5,
+    "recall": 0.5
+   },
+   "normalised": {
+    "tp": 30,
+    "fp": 30,
+    "fn": 30,
+    "precision": 0.5,
+    "recall": 0.5
+   }
+  },
+  "price": {
+   "exact": {
+    "tp": 60,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "normalised": {
+    "tp": 60,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "currency": {
+   "exact": {
+    "tp": 60,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "normalised": {
+    "tp": 60,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "in_stock": {
+   "exact": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "normalised": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "rating": {
+   "exact": {
+    "tp": 60,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "normalised": {
+    "tp": 60,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "category": {
+   "exact": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "normalised": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "image_url": {
+   "exact": {
+    "tp": 60,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "normalised": {
+    "tp": 60,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "product_url": {
+   "exact": {
+    "tp": 60,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "normalised": {
+    "tp": 60,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  }
+ },
+ "by_site": {
+  "books": {
+   "title": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "price": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "currency": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "in_stock": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "rating": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "category": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "image_url": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "product_url": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  },
+  "webscraper": {
+   "title": {
+    "tp": 0,
+    "fp": 30,
+    "fn": 30,
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "price": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "currency": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "in_stock": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "recall": null
+   },
+   "rating": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "category": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "recall": null
+   },
+   "image_url": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   },
+   "product_url": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0
+   }
+  }
+ },
+ "diffs": [
+  {
+   "id": "webscraper:product-10",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/10",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Lenovo IdeaTab",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-11",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/11",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Acer Iconia",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-12",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/12",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Asus MeMO Pad",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-13",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/13",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Amazon Kindle",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-14",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/14",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "iPad Mini Retina",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-15",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/15",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "IdeaTab A3500L",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-16",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/16",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Galaxy Tab",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-17",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/17",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "IdeaTab A3500-H",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-18",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/18",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Galaxy Tab 3",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-19",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/19",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Galaxy Note",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-20",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/20",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "MeMO Pad 7",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-21",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/21",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Galaxy Tab 4",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-22",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/22",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Galaxy Tab 3",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-23",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/23",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Memo Pad HD 7",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-24",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/24",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Galaxy Note 10.1",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-25",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/25",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "MeMo PAD FHD 10",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-26",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/26",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "IdeaTab S5000",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-27",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/27",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Iconia B1-730HD",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-28",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/28",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "IdeaTab A8-50",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-29",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/29",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Galaxy Note",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-30",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/30",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Apple iPad Air",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-1",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/1",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Nokia 123",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-2",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/2",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "LG Optimus",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-3",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/3",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Samsung Galaxy",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-4",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/4",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Nokia X",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-5",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/5",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Sony Xperia",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-6",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/6",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Ubuntu Edge",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-7",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/7",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Iphone",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-8",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/8",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Iphone",
+   "pred": "Home"
+  },
+  {
+   "id": "webscraper:product-9",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/9",
+   "field": "title",
+   "kind": "wrong",
+   "gold": "Iphone",
+   "pred": "Home"
+  }
+ ]
+}

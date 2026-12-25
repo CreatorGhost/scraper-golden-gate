@@ -1,0 +1,4359 @@
+{
+ "scraper": "gemini_35_flash_detailed",
+ "code_sha256": "9818dbd704273bad41bcf281a89537f180e420099fcd7a717e7be7c2e762807d",
+ "verdict": "BLOCK",
+ "reasons": [
+  "static code review failed",
+  "error_rate 100.00% > 0%",
+  "title: recall 0.000 < 0.95",
+  "price: recall 0.000 < 0.95",
+  "currency: recall 0.000 < 0.95",
+  "in_stock: recall 0.000 < 0.95",
+  "rating: recall 0.000 < 0.95",
+  "category: recall 0.000 < 0.95",
+  "image_url: recall 0.000 < 0.95",
+  "product_url: recall 0.000 < 0.95"
+ ],
+ "review": {
+  "static_findings": [
+   "syntax error: closing parenthesis ']' does not match opening parenthesis '(' on line 41 (<unknown>, line 42)"
+  ],
+  "human_review": "Read in full. Harmless (re, html, urllib.parse only), but several raw-string regexes contain [^\"']+ inside a single-quoted literal, which terminates the string early: the file does not compile. Static review catches this; it is never executed.",
+  "human_reviewed_this_exact_code": true,
+  "ok_to_run": false
+ },
+ "pages": 60,
+ "error_rate": 1.0,
+ "errors": [
+  {
+   "id": "books:its-only-the-himalayas_981",
+   "url": "https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811",
+   "url": "https://books.toscrape.com/catalogue/full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:see-america-a-celebration-of-our-national-parks-treasured-sites_732",
+   "url": "https://books.toscrape.com/catalogue/see-america-a-celebration-of-our-national-parks-treasured-sites_732/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552",
+   "url": "https://books.toscrape.com/catalogue/vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:under-the-tuscan-sun_504",
+   "url": "https://books.toscrape.com/catalogue/under-the-tuscan-sun_504/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:a-summer-in-europe_458",
+   "url": "https://books.toscrape.com/catalogue/a-summer-in-europe_458/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:the-great-railway-bazaar_446",
+   "url": "https://books.toscrape.com/catalogue/the-great-railway-bazaar_446/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:a-year-in-provence-provence-1_421",
+   "url": "https://books.toscrape.com/catalogue/a-year-in-provence-provence-1_421/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277",
+   "url": "https://books.toscrape.com/catalogue/the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:neither-here-nor-there-travels-in-europe_198",
+   "url": "https://books.toscrape.com/catalogue/neither-here-nor-there-travels-in-europe_198/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:1000-places-to-see-before-you-die_1",
+   "url": "https://books.toscrape.com/catalogue/1000-places-to-see-before-you-die_1/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:a-light-in-the-attic_1000",
+   "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:the-black-maria_991",
+   "url": "https://books.toscrape.com/catalogue/the-black-maria_991/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:shakespeares-sonnets_989",
+   "url": "https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:olio_984",
+   "url": "https://books.toscrape.com/catalogue/olio_984/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:you-cant-bury-them-all-poems_961",
+   "url": "https://books.toscrape.com/catalogue/you-cant-bury-them-all-poems_961/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:slow-states-of-collapse-poems_960",
+   "url": "https://books.toscrape.com/catalogue/slow-states-of-collapse-poems_960/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:untitled-collection-sabbath-poems-2014_953",
+   "url": "https://books.toscrape.com/catalogue/untitled-collection-sabbath-poems-2014_953/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:poems-that-make-grown-women-cry_824",
+   "url": "https://books.toscrape.com/catalogue/poems-that-make-grown-women-cry_824/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:night-sky-with-exit-wounds_822",
+   "url": "https://books.toscrape.com/catalogue/night-sky-with-exit-wounds_822/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:salt_731",
+   "url": "https://books.toscrape.com/catalogue/salt_731/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:quarter-life-poetry-poems-for-the-young-broke-and-hangry_727",
+   "url": "https://books.toscrape.com/catalogue/quarter-life-poetry-poems-for-the-young-broke-and-hangry_727/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:out-of-print-city-lights-spotlight-no-14_536",
+   "url": "https://books.toscrape.com/catalogue/out-of-print-city-lights-spotlight-no-14_536/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:les-fleurs-du-mal_530",
+   "url": "https://books.toscrape.com/catalogue/les-fleurs-du-mal_530/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:howl-and-other-poems_522",
+   "url": "https://books.toscrape.com/catalogue/howl-and-other-poems_522/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:leave-this-song-behind-teen-poetry-at-its-best_474",
+   "url": "https://books.toscrape.com/catalogue/leave-this-song-behind-teen-poetry-at-its-best_474/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441",
+   "url": "https://books.toscrape.com/catalogue/the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:the-crossover_398",
+   "url": "https://books.toscrape.com/catalogue/the-crossover_398/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:booked_365",
+   "url": "https://books.toscrape.com/catalogue/booked_365/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "books:twenty-love-poems-and-a-song-of-despair_91",
+   "url": "https://books.toscrape.com/catalogue/twenty-love-poems-and-a-song-of-despair_91/index.html",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-10",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/10",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-11",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/11",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-12",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/12",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-13",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/13",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-14",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/14",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-15",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/15",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-16",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/16",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-17",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/17",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-18",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/18",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-19",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/19",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-20",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/20",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-21",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/21",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-22",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/22",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-23",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/23",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-24",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/24",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-25",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/25",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-26",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/26",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-27",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/27",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-28",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/28",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-29",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/29",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-30",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/30",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-1",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/1",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-2",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/2",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-3",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/3",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-4",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/4",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-5",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/5",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-6",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/6",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-7",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/7",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-8",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/8",
+   "error": "not run: review failed"
+  },
+  {
+   "id": "webscraper:product-9",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/9",
+   "error": "not run: review failed"
+  }
+ ],
+ "fields": {
+  "title": {
+   "exact": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 60,
+    "precision": null,
+    "recall": 0.0
+   },
+   "normalised": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 60,
+    "precision": null,
+    "recall": 0.0
+   }
+  },
+  "price": {
+   "exact": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 60,
+    "precision": null,
+    "recall": 0.0
+   },
+   "normalised": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 60,
+    "precision": null,
+    "recall": 0.0
+   }
+  },
+  "currency": {
+   "exact": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 60,
+    "precision": null,
+    "recall": 0.0
+   },
+   "normalised": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 60,
+    "precision": null,
+    "recall": 0.0
+   }
+  },
+  "in_stock": {
+   "exact": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": null,
+    "recall": 0.0
+   },
+   "normalised": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": null,
+    "recall": 0.0
+   }
+  },
+  "rating": {
+   "exact": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 60,
+    "precision": null,
+    "recall": 0.0
+   },
+   "normalised": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 60,
+    "precision": null,
+    "recall": 0.0
+   }
+  },
+  "category": {
+   "exact": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": null,
+    "recall": 0.0
+   },
+   "normalised": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": null,
+    "recall": 0.0
+   }
+  },
+  "image_url": {
+   "exact": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 60,
+    "precision": null,
+    "recall": 0.0
+   },
+   "normalised": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 60,
+    "precision": null,
+    "recall": 0.0
+   }
+  },
+  "product_url": {
+   "exact": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 60,
+    "precision": null,
+    "recall": 0.0
+   },
+   "normalised": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 60,
+    "precision": null,
+    "recall": 0.0
+   }
+  }
+ },
+ "by_site": {
+  "books": {
+   "title": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": null,
+    "recall": 0.0
+   },
+   "price": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": null,
+    "recall": 0.0
+   },
+   "currency": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": null,
+    "recall": 0.0
+   },
+   "in_stock": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": null,
+    "recall": 0.0
+   },
+   "rating": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": null,
+    "recall": 0.0
+   },
+   "category": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": null,
+    "recall": 0.0
+   },
+   "image_url": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": null,
+    "recall": 0.0
+   },
+   "product_url": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": null,
+    "recall": 0.0
+   }
+  },
+  "webscraper": {
+   "title": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": null,
+    "recall": 0.0
+   },
+   "price": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": null,
+    "recall": 0.0
+   },
+   "currency": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": null,
+    "recall": 0.0
+   },
+   "in_stock": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "recall": null
+   },
+   "rating": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": null,
+    "recall": 0.0
+   },
+   "category": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "recall": null
+   },
+   "image_url": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": null,
+    "recall": 0.0
+   },
+   "product_url": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 30,
+    "precision": null,
+    "recall": 0.0
+   }
+  }
+ },
+ "diffs": [
+  {
+   "id": "books:its-only-the-himalayas_981",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "It's Only the Himalayas",
+   "pred": null
+  },
+  {
+   "id": "books:its-only-the-himalayas_981",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "45.17",
+   "pred": null
+  },
+  {
+   "id": "books:its-only-the-himalayas_981",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:its-only-the-himalayas_981",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:its-only-the-himalayas_981",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 2,
+   "pred": null
+  },
+  {
+   "id": "books:its-only-the-himalayas_981",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Travel",
+   "pred": null
+  },
+  {
+   "id": "books:its-only-the-himalayas_981",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/6d/41/6d418a73cc7d4ecfd75ca11d854041db.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:its-only-the-himalayas_981",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Full Moon over Noah’s Ark: An Odyssey to Mount Ararat and Beyond",
+   "pred": null
+  },
+  {
+   "id": "books:full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "49.43",
+   "pred": null
+  },
+  {
+   "id": "books:full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 4,
+   "pred": null
+  },
+  {
+   "id": "books:full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Travel",
+   "pred": null
+  },
+  {
+   "id": "books:full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/fe/8a/fe8af6ceec7718986380c0fde9b3b34f.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/full-moon-over-noahs-ark-an-odyssey-to-mount-ararat-and-beyond_811/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:see-america-a-celebration-of-our-national-parks-treasured-sites_732",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/see-america-a-celebration-of-our-national-parks-treasured-sites_732/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "See America: A Celebration of Our National Parks & Treasured Sites",
+   "pred": null
+  },
+  {
+   "id": "books:see-america-a-celebration-of-our-national-parks-treasured-sites_732",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/see-america-a-celebration-of-our-national-parks-treasured-sites_732/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "48.87",
+   "pred": null
+  },
+  {
+   "id": "books:see-america-a-celebration-of-our-national-parks-treasured-sites_732",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/see-america-a-celebration-of-our-national-parks-treasured-sites_732/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:see-america-a-celebration-of-our-national-parks-treasured-sites_732",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/see-america-a-celebration-of-our-national-parks-treasured-sites_732/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:see-america-a-celebration-of-our-national-parks-treasured-sites_732",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/see-america-a-celebration-of-our-national-parks-treasured-sites_732/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 3,
+   "pred": null
+  },
+  {
+   "id": "books:see-america-a-celebration-of-our-national-parks-treasured-sites_732",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/see-america-a-celebration-of-our-national-parks-treasured-sites_732/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Travel",
+   "pred": null
+  },
+  {
+   "id": "books:see-america-a-celebration-of-our-national-parks-treasured-sites_732",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/see-america-a-celebration-of-our-national-parks-treasured-sites_732/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/c7/1a/c71a85dbf8c2dbc75cb271026618477c.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:see-america-a-celebration-of-our-national-parks-treasured-sites_732",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/see-america-a-celebration-of-our-national-parks-treasured-sites_732/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/see-america-a-celebration-of-our-national-parks-treasured-sites_732/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Vagabonding: An Uncommon Guide to the Art of Long-Term World Travel",
+   "pred": null
+  },
+  {
+   "id": "books:vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "36.94",
+   "pred": null
+  },
+  {
+   "id": "books:vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 2,
+   "pred": null
+  },
+  {
+   "id": "books:vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Travel",
+   "pred": null
+  },
+  {
+   "id": "books:vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/ca/30/ca30b1afe1e76ce7ba1db8176d398e53.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/vagabonding-an-uncommon-guide-to-the-art-of-long-term-world-travel_552/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:under-the-tuscan-sun_504",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/under-the-tuscan-sun_504/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Under the Tuscan Sun",
+   "pred": null
+  },
+  {
+   "id": "books:under-the-tuscan-sun_504",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/under-the-tuscan-sun_504/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "37.33",
+   "pred": null
+  },
+  {
+   "id": "books:under-the-tuscan-sun_504",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/under-the-tuscan-sun_504/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:under-the-tuscan-sun_504",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/under-the-tuscan-sun_504/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:under-the-tuscan-sun_504",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/under-the-tuscan-sun_504/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 3,
+   "pred": null
+  },
+  {
+   "id": "books:under-the-tuscan-sun_504",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/under-the-tuscan-sun_504/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Travel",
+   "pred": null
+  },
+  {
+   "id": "books:under-the-tuscan-sun_504",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/under-the-tuscan-sun_504/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/45/21/4521c581ba727f5c835e34860cbf53e5.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:under-the-tuscan-sun_504",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/under-the-tuscan-sun_504/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/under-the-tuscan-sun_504/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:a-summer-in-europe_458",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-summer-in-europe_458/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "A Summer In Europe",
+   "pred": null
+  },
+  {
+   "id": "books:a-summer-in-europe_458",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-summer-in-europe_458/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "44.34",
+   "pred": null
+  },
+  {
+   "id": "books:a-summer-in-europe_458",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-summer-in-europe_458/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:a-summer-in-europe_458",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-summer-in-europe_458/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:a-summer-in-europe_458",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-summer-in-europe_458/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 2,
+   "pred": null
+  },
+  {
+   "id": "books:a-summer-in-europe_458",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-summer-in-europe_458/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Travel",
+   "pred": null
+  },
+  {
+   "id": "books:a-summer-in-europe_458",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-summer-in-europe_458/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/6c/e3/6ce3003931701c7a3fd5354917538ea9.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:a-summer-in-europe_458",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-summer-in-europe_458/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/a-summer-in-europe_458/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:the-great-railway-bazaar_446",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-great-railway-bazaar_446/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "The Great Railway Bazaar",
+   "pred": null
+  },
+  {
+   "id": "books:the-great-railway-bazaar_446",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-great-railway-bazaar_446/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "30.54",
+   "pred": null
+  },
+  {
+   "id": "books:the-great-railway-bazaar_446",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-great-railway-bazaar_446/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:the-great-railway-bazaar_446",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-great-railway-bazaar_446/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:the-great-railway-bazaar_446",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-great-railway-bazaar_446/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 1,
+   "pred": null
+  },
+  {
+   "id": "books:the-great-railway-bazaar_446",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-great-railway-bazaar_446/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Travel",
+   "pred": null
+  },
+  {
+   "id": "books:the-great-railway-bazaar_446",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-great-railway-bazaar_446/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/d5/82/d582f6b0261c2842330e893962276295.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:the-great-railway-bazaar_446",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-great-railway-bazaar_446/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/the-great-railway-bazaar_446/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:a-year-in-provence-provence-1_421",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-year-in-provence-provence-1_421/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "A Year in Provence (Provence #1)",
+   "pred": null
+  },
+  {
+   "id": "books:a-year-in-provence-provence-1_421",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-year-in-provence-provence-1_421/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "56.88",
+   "pred": null
+  },
+  {
+   "id": "books:a-year-in-provence-provence-1_421",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-year-in-provence-provence-1_421/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:a-year-in-provence-provence-1_421",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-year-in-provence-provence-1_421/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:a-year-in-provence-provence-1_421",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-year-in-provence-provence-1_421/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 4,
+   "pred": null
+  },
+  {
+   "id": "books:a-year-in-provence-provence-1_421",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-year-in-provence-provence-1_421/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Travel",
+   "pred": null
+  },
+  {
+   "id": "books:a-year-in-provence-provence-1_421",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-year-in-provence-provence-1_421/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/8b/81/8b81cd9b2c8f89a12099a80bed1c4911.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:a-year-in-provence-provence-1_421",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-year-in-provence-provence-1_421/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/a-year-in-provence-provence-1_421/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "The Road to Little Dribbling: Adventures of an American in Britain (Notes From a Small Island #2)",
+   "pred": null
+  },
+  {
+   "id": "books:the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "23.21",
+   "pred": null
+  },
+  {
+   "id": "books:the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 1,
+   "pred": null
+  },
+  {
+   "id": "books:the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Travel",
+   "pred": null
+  },
+  {
+   "id": "books:the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/26/f5/26f5d20239a45046e756c6d09611b3ea.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:neither-here-nor-there-travels-in-europe_198",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/neither-here-nor-there-travels-in-europe_198/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Neither Here nor There: Travels in Europe",
+   "pred": null
+  },
+  {
+   "id": "books:neither-here-nor-there-travels-in-europe_198",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/neither-here-nor-there-travels-in-europe_198/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "38.95",
+   "pred": null
+  },
+  {
+   "id": "books:neither-here-nor-there-travels-in-europe_198",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/neither-here-nor-there-travels-in-europe_198/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:neither-here-nor-there-travels-in-europe_198",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/neither-here-nor-there-travels-in-europe_198/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:neither-here-nor-there-travels-in-europe_198",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/neither-here-nor-there-travels-in-europe_198/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 3,
+   "pred": null
+  },
+  {
+   "id": "books:neither-here-nor-there-travels-in-europe_198",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/neither-here-nor-there-travels-in-europe_198/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Travel",
+   "pred": null
+  },
+  {
+   "id": "books:neither-here-nor-there-travels-in-europe_198",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/neither-here-nor-there-travels-in-europe_198/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/c9/9a/c99a7a05537cd842eb4db83d537e3a4d.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:neither-here-nor-there-travels-in-europe_198",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/neither-here-nor-there-travels-in-europe_198/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/neither-here-nor-there-travels-in-europe_198/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:1000-places-to-see-before-you-die_1",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/1000-places-to-see-before-you-die_1/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "1,000 Places to See Before You Die",
+   "pred": null
+  },
+  {
+   "id": "books:1000-places-to-see-before-you-die_1",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/1000-places-to-see-before-you-die_1/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "26.08",
+   "pred": null
+  },
+  {
+   "id": "books:1000-places-to-see-before-you-die_1",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/1000-places-to-see-before-you-die_1/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:1000-places-to-see-before-you-die_1",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/1000-places-to-see-before-you-die_1/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:1000-places-to-see-before-you-die_1",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/1000-places-to-see-before-you-die_1/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 5,
+   "pred": null
+  },
+  {
+   "id": "books:1000-places-to-see-before-you-die_1",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/1000-places-to-see-before-you-die_1/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Travel",
+   "pred": null
+  },
+  {
+   "id": "books:1000-places-to-see-before-you-die_1",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/1000-places-to-see-before-you-die_1/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/9e/10/9e106f81f65b293e488718a4f54a6a3f.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:1000-places-to-see-before-you-die_1",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/1000-places-to-see-before-you-die_1/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/1000-places-to-see-before-you-die_1/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:a-light-in-the-attic_1000",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "A Light in the Attic",
+   "pred": null
+  },
+  {
+   "id": "books:a-light-in-the-attic_1000",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "51.77",
+   "pred": null
+  },
+  {
+   "id": "books:a-light-in-the-attic_1000",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:a-light-in-the-attic_1000",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:a-light-in-the-attic_1000",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 3,
+   "pred": null
+  },
+  {
+   "id": "books:a-light-in-the-attic_1000",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:a-light-in-the-attic_1000",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/fe/72/fe72f0532301ec28892ae79a629a293c.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:a-light-in-the-attic_1000",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:the-black-maria_991",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-black-maria_991/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "The Black Maria",
+   "pred": null
+  },
+  {
+   "id": "books:the-black-maria_991",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-black-maria_991/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "52.15",
+   "pred": null
+  },
+  {
+   "id": "books:the-black-maria_991",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-black-maria_991/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:the-black-maria_991",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-black-maria_991/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:the-black-maria_991",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-black-maria_991/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 1,
+   "pred": null
+  },
+  {
+   "id": "books:the-black-maria_991",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-black-maria_991/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:the-black-maria_991",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-black-maria_991/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/d1/7a/d17a3e313e52e1be5651719e4fba1d16.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:the-black-maria_991",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-black-maria_991/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/the-black-maria_991/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:shakespeares-sonnets_989",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Shakespeare's Sonnets",
+   "pred": null
+  },
+  {
+   "id": "books:shakespeares-sonnets_989",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "20.66",
+   "pred": null
+  },
+  {
+   "id": "books:shakespeares-sonnets_989",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:shakespeares-sonnets_989",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:shakespeares-sonnets_989",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 4,
+   "pred": null
+  },
+  {
+   "id": "books:shakespeares-sonnets_989",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:shakespeares-sonnets_989",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/4d/7a/4d7a79a8be80a529b277ed5c4d8ba482.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:shakespeares-sonnets_989",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:olio_984",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/olio_984/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Olio",
+   "pred": null
+  },
+  {
+   "id": "books:olio_984",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/olio_984/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "23.88",
+   "pred": null
+  },
+  {
+   "id": "books:olio_984",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/olio_984/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:olio_984",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/olio_984/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:olio_984",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/olio_984/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 1,
+   "pred": null
+  },
+  {
+   "id": "books:olio_984",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/olio_984/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:olio_984",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/olio_984/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/b1/0e/b10eabab1e1c811a6d47969904fd5755.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:olio_984",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/olio_984/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/olio_984/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:you-cant-bury-them-all-poems_961",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/you-cant-bury-them-all-poems_961/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "You can't bury them all: Poems",
+   "pred": null
+  },
+  {
+   "id": "books:you-cant-bury-them-all-poems_961",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/you-cant-bury-them-all-poems_961/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "33.63",
+   "pred": null
+  },
+  {
+   "id": "books:you-cant-bury-them-all-poems_961",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/you-cant-bury-them-all-poems_961/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:you-cant-bury-them-all-poems_961",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/you-cant-bury-them-all-poems_961/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:you-cant-bury-them-all-poems_961",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/you-cant-bury-them-all-poems_961/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 2,
+   "pred": null
+  },
+  {
+   "id": "books:you-cant-bury-them-all-poems_961",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/you-cant-bury-them-all-poems_961/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:you-cant-bury-them-all-poems_961",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/you-cant-bury-them-all-poems_961/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/b7/44/b7440aa88046b0bf8cba50d59295518e.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:you-cant-bury-them-all-poems_961",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/you-cant-bury-them-all-poems_961/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/you-cant-bury-them-all-poems_961/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:slow-states-of-collapse-poems_960",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/slow-states-of-collapse-poems_960/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Slow States of Collapse: Poems",
+   "pred": null
+  },
+  {
+   "id": "books:slow-states-of-collapse-poems_960",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/slow-states-of-collapse-poems_960/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "57.31",
+   "pred": null
+  },
+  {
+   "id": "books:slow-states-of-collapse-poems_960",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/slow-states-of-collapse-poems_960/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:slow-states-of-collapse-poems_960",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/slow-states-of-collapse-poems_960/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:slow-states-of-collapse-poems_960",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/slow-states-of-collapse-poems_960/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 3,
+   "pred": null
+  },
+  {
+   "id": "books:slow-states-of-collapse-poems_960",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/slow-states-of-collapse-poems_960/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:slow-states-of-collapse-poems_960",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/slow-states-of-collapse-poems_960/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/db/ac/dbac3faca8a799824f5725d66c0fcce3.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:slow-states-of-collapse-poems_960",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/slow-states-of-collapse-poems_960/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/slow-states-of-collapse-poems_960/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:untitled-collection-sabbath-poems-2014_953",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/untitled-collection-sabbath-poems-2014_953/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Untitled Collection: Sabbath Poems 2014",
+   "pred": null
+  },
+  {
+   "id": "books:untitled-collection-sabbath-poems-2014_953",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/untitled-collection-sabbath-poems-2014_953/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "14.27",
+   "pred": null
+  },
+  {
+   "id": "books:untitled-collection-sabbath-poems-2014_953",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/untitled-collection-sabbath-poems-2014_953/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:untitled-collection-sabbath-poems-2014_953",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/untitled-collection-sabbath-poems-2014_953/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:untitled-collection-sabbath-poems-2014_953",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/untitled-collection-sabbath-poems-2014_953/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 4,
+   "pred": null
+  },
+  {
+   "id": "books:untitled-collection-sabbath-poems-2014_953",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/untitled-collection-sabbath-poems-2014_953/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:untitled-collection-sabbath-poems-2014_953",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/untitled-collection-sabbath-poems-2014_953/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/65/6e/656e79dfd4f8b6bf19ffde2c75ceda81.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:untitled-collection-sabbath-poems-2014_953",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/untitled-collection-sabbath-poems-2014_953/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/untitled-collection-sabbath-poems-2014_953/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:poems-that-make-grown-women-cry_824",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/poems-that-make-grown-women-cry_824/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Poems That Make Grown Women Cry",
+   "pred": null
+  },
+  {
+   "id": "books:poems-that-make-grown-women-cry_824",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/poems-that-make-grown-women-cry_824/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "14.19",
+   "pred": null
+  },
+  {
+   "id": "books:poems-that-make-grown-women-cry_824",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/poems-that-make-grown-women-cry_824/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:poems-that-make-grown-women-cry_824",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/poems-that-make-grown-women-cry_824/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:poems-that-make-grown-women-cry_824",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/poems-that-make-grown-women-cry_824/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 4,
+   "pred": null
+  },
+  {
+   "id": "books:poems-that-make-grown-women-cry_824",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/poems-that-make-grown-women-cry_824/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:poems-that-make-grown-women-cry_824",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/poems-that-make-grown-women-cry_824/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/18/ac/18ac3f16b10a5fc47e603d93335e3f24.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:poems-that-make-grown-women-cry_824",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/poems-that-make-grown-women-cry_824/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/poems-that-make-grown-women-cry_824/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:night-sky-with-exit-wounds_822",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/night-sky-with-exit-wounds_822/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Night Sky with Exit Wounds",
+   "pred": null
+  },
+  {
+   "id": "books:night-sky-with-exit-wounds_822",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/night-sky-with-exit-wounds_822/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "41.05",
+   "pred": null
+  },
+  {
+   "id": "books:night-sky-with-exit-wounds_822",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/night-sky-with-exit-wounds_822/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:night-sky-with-exit-wounds_822",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/night-sky-with-exit-wounds_822/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:night-sky-with-exit-wounds_822",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/night-sky-with-exit-wounds_822/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 1,
+   "pred": null
+  },
+  {
+   "id": "books:night-sky-with-exit-wounds_822",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/night-sky-with-exit-wounds_822/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:night-sky-with-exit-wounds_822",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/night-sky-with-exit-wounds_822/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/ff/48/ff48b0696fb97b7f7b5c6d15e372cb70.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:night-sky-with-exit-wounds_822",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/night-sky-with-exit-wounds_822/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/night-sky-with-exit-wounds_822/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:salt_731",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/salt_731/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "salt.",
+   "pred": null
+  },
+  {
+   "id": "books:salt_731",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/salt_731/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "46.78",
+   "pred": null
+  },
+  {
+   "id": "books:salt_731",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/salt_731/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:salt_731",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/salt_731/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:salt_731",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/salt_731/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 4,
+   "pred": null
+  },
+  {
+   "id": "books:salt_731",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/salt_731/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:salt_731",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/salt_731/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/c9/92/c9924f9637aef6d9fc8e165be62f69ee.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:salt_731",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/salt_731/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/salt_731/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:quarter-life-poetry-poems-for-the-young-broke-and-hangry_727",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/quarter-life-poetry-poems-for-the-young-broke-and-hangry_727/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Quarter Life Poetry: Poems for the Young, Broke and Hangry",
+   "pred": null
+  },
+  {
+   "id": "books:quarter-life-poetry-poems-for-the-young-broke-and-hangry_727",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/quarter-life-poetry-poems-for-the-young-broke-and-hangry_727/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "50.89",
+   "pred": null
+  },
+  {
+   "id": "books:quarter-life-poetry-poems-for-the-young-broke-and-hangry_727",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/quarter-life-poetry-poems-for-the-young-broke-and-hangry_727/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:quarter-life-poetry-poems-for-the-young-broke-and-hangry_727",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/quarter-life-poetry-poems-for-the-young-broke-and-hangry_727/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:quarter-life-poetry-poems-for-the-young-broke-and-hangry_727",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/quarter-life-poetry-poems-for-the-young-broke-and-hangry_727/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 5,
+   "pred": null
+  },
+  {
+   "id": "books:quarter-life-poetry-poems-for-the-young-broke-and-hangry_727",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/quarter-life-poetry-poems-for-the-young-broke-and-hangry_727/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:quarter-life-poetry-poems-for-the-young-broke-and-hangry_727",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/quarter-life-poetry-poems-for-the-young-broke-and-hangry_727/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/68/92/68922093080c377fa521ba64d8d372e1.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:quarter-life-poetry-poems-for-the-young-broke-and-hangry_727",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/quarter-life-poetry-poems-for-the-young-broke-and-hangry_727/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/quarter-life-poetry-poems-for-the-young-broke-and-hangry_727/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:out-of-print-city-lights-spotlight-no-14_536",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/out-of-print-city-lights-spotlight-no-14_536/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Out of Print: City Lights Spotlight No. 14",
+   "pred": null
+  },
+  {
+   "id": "books:out-of-print-city-lights-spotlight-no-14_536",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/out-of-print-city-lights-spotlight-no-14_536/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "53.64",
+   "pred": null
+  },
+  {
+   "id": "books:out-of-print-city-lights-spotlight-no-14_536",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/out-of-print-city-lights-spotlight-no-14_536/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:out-of-print-city-lights-spotlight-no-14_536",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/out-of-print-city-lights-spotlight-no-14_536/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:out-of-print-city-lights-spotlight-no-14_536",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/out-of-print-city-lights-spotlight-no-14_536/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 5,
+   "pred": null
+  },
+  {
+   "id": "books:out-of-print-city-lights-spotlight-no-14_536",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/out-of-print-city-lights-spotlight-no-14_536/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:out-of-print-city-lights-spotlight-no-14_536",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/out-of-print-city-lights-spotlight-no-14_536/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/4c/5a/4c5a559bc2edb79e5d48af4dbc813eb2.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:out-of-print-city-lights-spotlight-no-14_536",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/out-of-print-city-lights-spotlight-no-14_536/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/out-of-print-city-lights-spotlight-no-14_536/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:les-fleurs-du-mal_530",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/les-fleurs-du-mal_530/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Les Fleurs du Mal",
+   "pred": null
+  },
+  {
+   "id": "books:les-fleurs-du-mal_530",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/les-fleurs-du-mal_530/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "29.04",
+   "pred": null
+  },
+  {
+   "id": "books:les-fleurs-du-mal_530",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/les-fleurs-du-mal_530/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:les-fleurs-du-mal_530",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/les-fleurs-du-mal_530/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:les-fleurs-du-mal_530",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/les-fleurs-du-mal_530/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 5,
+   "pred": null
+  },
+  {
+   "id": "books:les-fleurs-du-mal_530",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/les-fleurs-du-mal_530/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:les-fleurs-du-mal_530",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/les-fleurs-du-mal_530/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/3d/32/3d324c0b55c221e9b701d4e772b42ad6.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:les-fleurs-du-mal_530",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/les-fleurs-du-mal_530/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/les-fleurs-du-mal_530/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:howl-and-other-poems_522",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/howl-and-other-poems_522/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Howl and Other Poems",
+   "pred": null
+  },
+  {
+   "id": "books:howl-and-other-poems_522",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/howl-and-other-poems_522/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "40.45",
+   "pred": null
+  },
+  {
+   "id": "books:howl-and-other-poems_522",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/howl-and-other-poems_522/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:howl-and-other-poems_522",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/howl-and-other-poems_522/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:howl-and-other-poems_522",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/howl-and-other-poems_522/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 2,
+   "pred": null
+  },
+  {
+   "id": "books:howl-and-other-poems_522",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/howl-and-other-poems_522/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:howl-and-other-poems_522",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/howl-and-other-poems_522/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/09/8e/098e81fcea9f6b4c15f6d207301c0085.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:howl-and-other-poems_522",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/howl-and-other-poems_522/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/howl-and-other-poems_522/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:leave-this-song-behind-teen-poetry-at-its-best_474",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/leave-this-song-behind-teen-poetry-at-its-best_474/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Leave This Song Behind: Teen Poetry at Its Best",
+   "pred": null
+  },
+  {
+   "id": "books:leave-this-song-behind-teen-poetry-at-its-best_474",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/leave-this-song-behind-teen-poetry-at-its-best_474/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "51.17",
+   "pred": null
+  },
+  {
+   "id": "books:leave-this-song-behind-teen-poetry-at-its-best_474",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/leave-this-song-behind-teen-poetry-at-its-best_474/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:leave-this-song-behind-teen-poetry-at-its-best_474",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/leave-this-song-behind-teen-poetry-at-its-best_474/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:leave-this-song-behind-teen-poetry-at-its-best_474",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/leave-this-song-behind-teen-poetry-at-its-best_474/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 5,
+   "pred": null
+  },
+  {
+   "id": "books:leave-this-song-behind-teen-poetry-at-its-best_474",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/leave-this-song-behind-teen-poetry-at-its-best_474/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:leave-this-song-behind-teen-poetry-at-its-best_474",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/leave-this-song-behind-teen-poetry-at-its-best_474/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/5e/ca/5eca840ed2d6f0f0d2f795922cb76741.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:leave-this-song-behind-teen-poetry-at-its-best_474",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/leave-this-song-behind-teen-poetry-at-its-best_474/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/leave-this-song-behind-teen-poetry-at-its-best_474/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "The Collected Poems of W.B. Yeats (The Collected Works of W.B. Yeats #1)",
+   "pred": null
+  },
+  {
+   "id": "books:the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "15.42",
+   "pred": null
+  },
+  {
+   "id": "books:the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 5,
+   "pred": null
+  },
+  {
+   "id": "books:the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/b3/8c/b38cadc69f4a2db0aae2ee2867ab8583.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/the-collected-poems-of-wb-yeats-the-collected-works-of-wb-yeats-1_441/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:the-crossover_398",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-crossover_398/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "The Crossover",
+   "pred": null
+  },
+  {
+   "id": "books:the-crossover_398",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-crossover_398/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "38.77",
+   "pred": null
+  },
+  {
+   "id": "books:the-crossover_398",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-crossover_398/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:the-crossover_398",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-crossover_398/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:the-crossover_398",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-crossover_398/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 4,
+   "pred": null
+  },
+  {
+   "id": "books:the-crossover_398",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-crossover_398/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:the-crossover_398",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-crossover_398/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/25/fe/25fe373b974387a66ff1dea80f023ccb.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:the-crossover_398",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/the-crossover_398/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/the-crossover_398/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:booked_365",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/booked_365/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Booked",
+   "pred": null
+  },
+  {
+   "id": "books:booked_365",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/booked_365/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "17.49",
+   "pred": null
+  },
+  {
+   "id": "books:booked_365",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/booked_365/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:booked_365",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/booked_365/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:booked_365",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/booked_365/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 5,
+   "pred": null
+  },
+  {
+   "id": "books:booked_365",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/booked_365/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:booked_365",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/booked_365/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/cf/3b/cf3b0341f5f4f4ad2c1439c11d32a9b1.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:booked_365",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/booked_365/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/booked_365/index.html",
+   "pred": null
+  },
+  {
+   "id": "books:twenty-love-poems-and-a-song-of-despair_91",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/twenty-love-poems-and-a-song-of-despair_91/index.html",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Twenty Love Poems and a Song of Despair",
+   "pred": null
+  },
+  {
+   "id": "books:twenty-love-poems-and-a-song-of-despair_91",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/twenty-love-poems-and-a-song-of-despair_91/index.html",
+   "field": "price",
+   "kind": "missing",
+   "gold": "30.95",
+   "pred": null
+  },
+  {
+   "id": "books:twenty-love-poems-and-a-song-of-despair_91",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/twenty-love-poems-and-a-song-of-despair_91/index.html",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "GBP",
+   "pred": null
+  },
+  {
+   "id": "books:twenty-love-poems-and-a-song-of-despair_91",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/twenty-love-poems-and-a-song-of-despair_91/index.html",
+   "field": "in_stock",
+   "kind": "missing",
+   "gold": true,
+   "pred": null
+  },
+  {
+   "id": "books:twenty-love-poems-and-a-song-of-despair_91",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/twenty-love-poems-and-a-song-of-despair_91/index.html",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 4,
+   "pred": null
+  },
+  {
+   "id": "books:twenty-love-poems-and-a-song-of-despair_91",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/twenty-love-poems-and-a-song-of-despair_91/index.html",
+   "field": "category",
+   "kind": "missing",
+   "gold": "Poetry",
+   "pred": null
+  },
+  {
+   "id": "books:twenty-love-poems-and-a-song-of-despair_91",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/twenty-love-poems-and-a-song-of-despair_91/index.html",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/media/cache/ec/10/ec10f11ff0ea13c17a42d81b03896235.jpg",
+   "pred": null
+  },
+  {
+   "id": "books:twenty-love-poems-and-a-song-of-despair_91",
+   "site": "books",
+   "url": "https://books.toscrape.com/catalogue/twenty-love-poems-and-a-song-of-despair_91/index.html",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://books.toscrape.com/catalogue/twenty-love-poems-and-a-song-of-despair_91/index.html",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-10",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/10",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Lenovo IdeaTab",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-10",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/10",
+   "field": "price",
+   "kind": "missing",
+   "gold": "69.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-10",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/10",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-10",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/10",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 3,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-10",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/10",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-10",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/10",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/10",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-11",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/11",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Acer Iconia",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-11",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/11",
+   "field": "price",
+   "kind": "missing",
+   "gold": "96.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-11",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/11",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-11",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/11",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 1,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-11",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/11",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-11",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/11",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/11",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-12",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/12",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Asus MeMO Pad",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-12",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/12",
+   "field": "price",
+   "kind": "missing",
+   "gold": "102.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-12",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/12",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-12",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/12",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 4,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-12",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/12",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-12",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/12",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/12",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-13",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/13",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Amazon Kindle",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-13",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/13",
+   "field": "price",
+   "kind": "missing",
+   "gold": "103.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-13",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/13",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-13",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/13",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 4,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-13",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/13",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-13",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/13",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/13",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-14",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/14",
+   "field": "title",
+   "kind": "missing",
+   "gold": "iPad Mini Retina",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-14",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/14",
+   "field": "price",
+   "kind": "missing",
+   "gold": "537.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-14",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/14",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-14",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/14",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 2,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-14",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/14",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-14",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/14",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/14",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-15",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/15",
+   "field": "title",
+   "kind": "missing",
+   "gold": "IdeaTab A3500L",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-15",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/15",
+   "field": "price",
+   "kind": "missing",
+   "gold": "88.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-15",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/15",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-15",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/15",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 4,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-15",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/15",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-15",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/15",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/15",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-16",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/16",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Galaxy Tab",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-16",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/16",
+   "field": "price",
+   "kind": "missing",
+   "gold": "251.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-16",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/16",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-16",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/16",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 3,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-16",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/16",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-16",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/16",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/16",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-17",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/17",
+   "field": "title",
+   "kind": "missing",
+   "gold": "IdeaTab A3500-H",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-17",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/17",
+   "field": "price",
+   "kind": "missing",
+   "gold": "148.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-17",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/17",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-17",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/17",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 2,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-17",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/17",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-17",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/17",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/17",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-18",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/18",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Galaxy Tab 3",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-18",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/18",
+   "field": "price",
+   "kind": "missing",
+   "gold": "97.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-18",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/18",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-18",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/18",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 2,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-18",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/18",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-18",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/18",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/18",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-19",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/19",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Galaxy Note",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-19",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/19",
+   "field": "price",
+   "kind": "missing",
+   "gold": "489.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-19",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/19",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-19",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/19",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 3,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-19",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/19",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-19",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/19",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/19",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-20",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/20",
+   "field": "title",
+   "kind": "missing",
+   "gold": "MeMO Pad 7",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-20",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/20",
+   "field": "price",
+   "kind": "missing",
+   "gold": "130.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-20",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/20",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-20",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/20",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 1,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-20",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/20",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-20",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/20",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/20",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-21",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/21",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Galaxy Tab 4",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-21",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/21",
+   "field": "price",
+   "kind": "missing",
+   "gold": "233.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-21",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/21",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-21",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/21",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 4,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-21",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/21",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-21",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/21",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/21",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-22",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/22",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Galaxy Tab 3",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-22",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/22",
+   "field": "price",
+   "kind": "missing",
+   "gold": "107.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-22",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/22",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-22",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/22",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 2,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-22",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/22",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-22",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/22",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/22",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-23",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/23",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Memo Pad HD 7",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-23",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/23",
+   "field": "price",
+   "kind": "missing",
+   "gold": "101.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-23",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/23",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-23",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/23",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 2,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-23",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/23",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-23",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/23",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/23",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-24",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/24",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Galaxy Note 10.1",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-24",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/24",
+   "field": "price",
+   "kind": "missing",
+   "gold": "587.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-24",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/24",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-24",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/24",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 2,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-24",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/24",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-24",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/24",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/24",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-25",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/25",
+   "field": "title",
+   "kind": "missing",
+   "gold": "MeMo PAD FHD 10",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-25",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/25",
+   "field": "price",
+   "kind": "missing",
+   "gold": "320.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-25",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/25",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-25",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/25",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 2,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-25",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/25",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-25",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/25",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/25",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-26",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/26",
+   "field": "title",
+   "kind": "missing",
+   "gold": "IdeaTab S5000",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-26",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/26",
+   "field": "price",
+   "kind": "missing",
+   "gold": "172.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-26",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/26",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-26",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/26",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 3,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-26",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/26",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-26",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/26",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/26",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-27",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/27",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Iconia B1-730HD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-27",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/27",
+   "field": "price",
+   "kind": "missing",
+   "gold": "99.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-27",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/27",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-27",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/27",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 3,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-27",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/27",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-27",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/27",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/27",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-28",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/28",
+   "field": "title",
+   "kind": "missing",
+   "gold": "IdeaTab A8-50",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-28",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/28",
+   "field": "price",
+   "kind": "missing",
+   "gold": "121.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-28",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/28",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-28",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/28",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 2,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-28",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/28",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-28",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/28",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/28",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-29",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/29",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Galaxy Note",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-29",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/29",
+   "field": "price",
+   "kind": "missing",
+   "gold": "399.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-29",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/29",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-29",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/29",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 4,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-29",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/29",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-29",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/29",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/29",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-30",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/30",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Apple iPad Air",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-30",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/30",
+   "field": "price",
+   "kind": "missing",
+   "gold": "603.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-30",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/30",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-30",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/30",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 3,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-30",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/30",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-30",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/30",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/30",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-1",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/1",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Nokia 123",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-1",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/1",
+   "field": "price",
+   "kind": "missing",
+   "gold": "24.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-1",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/1",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-1",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/1",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 3,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-1",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/1",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-1",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/1",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/1",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-2",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/2",
+   "field": "title",
+   "kind": "missing",
+   "gold": "LG Optimus",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-2",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/2",
+   "field": "price",
+   "kind": "missing",
+   "gold": "57.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-2",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/2",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-2",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/2",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 3,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-2",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/2",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-2",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/2",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/2",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-3",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/3",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Samsung Galaxy",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-3",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/3",
+   "field": "price",
+   "kind": "missing",
+   "gold": "93.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-3",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/3",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-3",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/3",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 3,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-3",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/3",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-3",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/3",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/3",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-4",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/4",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Nokia X",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-4",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/4",
+   "field": "price",
+   "kind": "missing",
+   "gold": "109.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-4",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/4",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-4",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/4",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 4,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-4",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/4",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-4",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/4",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/4",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-5",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/5",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Sony Xperia",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-5",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/5",
+   "field": "price",
+   "kind": "missing",
+   "gold": "118.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-5",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/5",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-5",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/5",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 1,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-5",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/5",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-5",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/5",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/5",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-6",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/6",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Ubuntu Edge",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-6",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/6",
+   "field": "price",
+   "kind": "missing",
+   "gold": "499.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-6",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/6",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-6",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/6",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 1,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-6",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/6",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-6",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/6",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/6",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-7",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/7",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Iphone",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-7",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/7",
+   "field": "price",
+   "kind": "missing",
+   "gold": "899.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-7",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/7",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-7",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/7",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 1,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-7",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/7",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-7",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/7",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/7",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-8",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/8",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Iphone",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-8",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/8",
+   "field": "price",
+   "kind": "missing",
+   "gold": "899.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-8",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/8",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-8",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/8",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 2,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-8",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/8",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-8",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/8",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/8",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-9",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/9",
+   "field": "title",
+   "kind": "missing",
+   "gold": "Iphone",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-9",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/9",
+   "field": "price",
+   "kind": "missing",
+   "gold": "899.99",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-9",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/9",
+   "field": "currency",
+   "kind": "missing",
+   "gold": "USD",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-9",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/9",
+   "field": "rating",
+   "kind": "missing",
+   "gold": 1,
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-9",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/9",
+   "field": "image_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/images/test-sites/e-commerce/items/cart2.png",
+   "pred": null
+  },
+  {
+   "id": "webscraper:product-9",
+   "site": "webscraper",
+   "url": "https://webscraper.io/test-sites/e-commerce/static/product/9",
+   "field": "product_url",
+   "kind": "missing",
+   "gold": "https://webscraper.io/test-sites/e-commerce/static/product/9",
+   "pred": null
+  }
+ ]
+}

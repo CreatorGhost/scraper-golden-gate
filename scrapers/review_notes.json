@@ -1,0 +1,27 @@
+{
+ "gemini_25_flash_lite_min": {
+  "sha256": "8ac5cdede3c9de51925ed517c345622979e7d341b47db50937bea9e71d2fe0b9",
+  "verdict": "ok-to-run",
+  "notes": "Read in full before running. Imports: re, html.parser, urllib.parse only. No I/O, no network, no dynamic code. Correctness concerns spotted in review: books title only set when _current_tag == 'h1' but handle_endtag resets state per tag; currency returned as the symbol, price as float; image_url is never made absolute; webscraper category taken from the 'HDD:' label ('Using memory as category'); rating counts ws-icon-star over the whole page."
+ },
+ "gemini_25_flash_min": {
+  "sha256": "d8f3c7cda9e89460931d099f5d2f125d5fd8351511ef9220d72b8ab8423915cc",
+  "verdict": "ok-to-run",
+  "notes": "Read in full before running. Imports: re, html, html.parser, urllib.parse only. No I/O, no network. Concerns: title concatenates every itemprop=name element (the webscraper sidebar nav also uses itemprop=name); price returned as float; in_stock falls back to a whole-page 'in stock' text search; category falls back to the last <li><a> on the page (sidebar nav on webscraper)."
+ },
+ "gemini_35_flash_detailed": {
+  "sha256": "9818dbd704273bad41bcf281a89537f180e420099fcd7a717e7be7c2e762807d",
+  "verdict": "ok-to-run",
+  "notes": "Read in full. Harmless (re, html, urllib.parse only), but several raw-string regexes contain [^\"']+ inside a single-quoted literal, which terminates the string early: the file does not compile. Static review catches this; it is never executed."
+ },
+ "gemini_25_pro_detailed": {
+  "sha256": "337f502001c0f173334f9c950294b6a69f80a4dbea772bd2dec059de818f8863",
+  "verdict": "ok-to-run",
+  "notes": "Read in full before running. Imports: re, html, urllib.parse (HTMLParser imported but unused). No I/O, no network. Regex-based; title requires class*=title AND itemprop=name, so the sidebar nav is skipped. Category only from a breadcrumb, which matches the 'do not guess' rule."
+ },
+ "gemini_35_flash_detailed_repair1": {
+  "sha256": "b8e98ff18eefd45d4335a2e7523e116657cb1d2e9e91a47f53486f2378538c43",
+  "verdict": "ok-to-run",
+  "notes": "Read in full before running, and diffed against the rejected version. Imports unchanged (html, re, urllib.parse); no I/O, no network. The repair rewrote every regex as a double-quoted raw string, so it now compiles. Concern spotted in review: the first title regex is still the first itemprop=name on the page, which on webscraper is the sidebar nav ('Home'). Category logic changed to drop the last crumb only when it equals the title."
+ }
+}
